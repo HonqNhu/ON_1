@@ -1,0 +1,1 @@
+Xung đột Git (Git conflict) xảy ra khi hai hoặc nhiều nhánh cùng chỉnh sửa một phần mã nguồn và Git không thể tự động hợp nhất các thay đổi đó. Khi đó, lập trình viên phải tự tay quyết định giữ lại, chỉnh sửa hoặc loại bỏ phần nào để hoàn tất quá trình merge
